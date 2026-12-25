@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24 23:53",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25 23:57",
   "timezone": "北京时间",
   "source": "腾讯行情：境内 ETF 收盘价与前收盘价",
   "etfs": [
     {
       "code": "510300",
       "name": "沪深300ETF",
-      "price": 4.006,
-      "prevClose": 4.003,
-      "changePct": 0.075
+      "price": 3.978,
+      "prevClose": 4.006,
+      "changePct": -0.699
     },
     {
       "code": "159920",
       "name": "恒生ETF",
-      "price": 1.335,
-      "prevClose": 1.334,
+      "price": 1.336,
+      "prevClose": 1.335,
       "changePct": 0.075
     },
     {
       "code": "511010",
       "name": "国债ETF",
-      "price": 140.73,
-      "prevClose": 140.726,
-      "changePct": 0.003
+      "price": 140.7,
+      "prevClose": 140.73,
+      "changePct": -0.021
     },
     {
       "code": "513500",
       "name": "标普500ETF",
-      "price": 2.599,
-      "prevClose": 2.566,
-      "changePct": 1.286
+      "price": 2.613,
+      "prevClose": 2.599,
+      "changePct": 0.539
     },
     {
       "code": "518880",
       "name": "黄金ETF",
-      "price": 7.471,
-      "prevClose": 7.375,
-      "changePct": 1.302
+      "price": 7.407,
+      "prevClose": 7.471,
+      "changePct": -0.857
     },
     {
       "code": "160140",
       "name": "美国REIT",
-      "price": 1.429,
-      "prevClose": 1.417,
-      "changePct": 0.847
+      "price": 1.447,
+      "prevClose": 1.429,
+      "changePct": 1.26
     }
   ]
 }
